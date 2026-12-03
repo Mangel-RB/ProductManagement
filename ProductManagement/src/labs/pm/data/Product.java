@@ -7,6 +7,7 @@
 
 package labs.pm.data;
 
+import java.io.Serializable;
 import java.math.BigDecimal;
 import java.time.LocalDate;
 import java.util.Objects;
@@ -31,7 +32,7 @@ import static  labs.pm.data.Rating.NOT_RATED;
  * @author oracle
  */
 
-public abstract sealed class Product implements Rateable<Product> permits Food, Drink { // Solo pueden heredar de esta clase las permitidas
+public abstract sealed class Product implements Rateable<Product>, Serializable permits Food, Drink { // Solo pueden heredar de esta clase las permitidas
 
     private int id;
     private String name;

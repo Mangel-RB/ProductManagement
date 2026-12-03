@@ -7,10 +7,12 @@
 
 package labs.pm.data;
 
+import java.io.Serializable;
+
 /**
  * @author manana
  **/
-public record Review(Rating rating, String comments) implements Comparable<Review> { // Los record son inmutables, pues no contienen setters
+public record Review(Rating rating, String comments) implements Comparable<Review>, Serializable { // Los record son inmutables, pues no contienen setters
 
     @Override
     public String toString() {

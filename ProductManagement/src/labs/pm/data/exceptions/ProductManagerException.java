@@ -10,7 +10,7 @@ package labs.pm.data.exceptions;
 /**
  * @author manana
  **/
-public class ProductManagerException extends Exception {
+public class ProductManagerException extends RuntimeException {
     public ProductManagerException(String message) {
         super(message);
     }
