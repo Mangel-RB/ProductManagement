@@ -381,7 +381,8 @@ public class ProductManager {
                     product = new Drink(id, name, price, rating);
                     break;
                 case "F":
-                    LocalDate bestBefore = LocalDate.parse((String) values[5], formatter.dateFomat);
+//                    LocalDate bestBefore = LocalDate.parse((String) values[5], formatter.dateFomat);
+                    LocalDate bestBefore = LocalDate.parse((String)values[5]);
                     product = new Food(id, name, price, rating, bestBefore);
                     break;
             }
